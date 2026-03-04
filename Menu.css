@@ -1,0 +1,85 @@
+body {
+    background-image: url(./Images/BG.png);
+    background-color: #FFF4F2;
+    color:black;
+    background-size: cover;
+}
+
+#Nav {
+    background-size: 100%;
+    background-repeat: no-repeat;
+    text-align: center;
+    padding: 10px;
+    margin: 10px;
+    font-size: 30px;
+    font-family:'Trebuchet MS';
+   
+}
+
+li {
+    display: inline;
+    padding: 10px;
+    justify-content: center;}
+
+a{
+    color: black;
+    text-decoration: none;
+}
+
+.nav-link{
+    color: black;
+    font-size:x-large;
+    margin-top: 200px;
+}
+
+@keyframes rotation {
+  from {
+    transform: rotate(0deg); /* Start at 0 degrees */
+  }
+  to {
+    transform: rotate(360deg); /* End at 360 degrees */
+  }
+}
+
+/* Apply the animation to the logo class */
+.Logo {
+  /* Set animation properties */
+  animation-name: rotation; /* Name of the keyframes animation */
+  animation-duration: 10s; /* Duration of one full spin (adjust as needed) */
+  animation-iteration-count: infinite; /* Makes it spin forever */
+  animation-timing-function: linear; /* Ensures a constant speed */
+  z-index: 1;
+  float:center;
+  margin: 5px;
+}
+
+.card-title{
+  text-align:center;
+}
+
+.card{
+    width: 300px;
+    margin: 20px;
+    padding: 10px;
+}
+
+.card-text {
+  text-align: center;
+  padding: 10px;
+}
+
+.card-img-top {
+  float: left;
+  padding: 10px;
+  width: 300px;
+  margin:auto;
+  justify-items: center;}
+
+ .btn-primary {
+    --bs-btn-bg:#654321;
+    --bs-btn-color:white;
+    --bs-btn-border-color:none;
+    --bs-btn-hover-bg:pink;
+    margin-left: 115px;
+    margin-right: 100px;
+  }

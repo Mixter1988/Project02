@@ -1,0 +1,123 @@
+body {
+    background-image: url(./Images/BG.png);
+    background-color: #FFF4F2;
+    color:black;
+    background-size: cover;
+}
+
+#Bs5-Carousel {
+    float:center;
+    width: auto;
+    margin: 50px;
+}
+
+.carousel-item img {
+    background-size: cover;
+    margin:auto;
+    display:block;
+    width:300px;
+}
+.carousel-caption{
+    color: black;
+}
+
+.nav-link{
+    color: black;
+    font-size:x-large;
+    margin-top: 200px;
+}
+
+@keyframes rotation {
+  from {
+    transform: rotate(0deg); /* Start at 0 degrees */
+  }
+  to {
+    transform: rotate(360deg); /* End at 360 degrees */
+  }
+}
+
+/* Apply the animation to the logo class */
+.Logo {
+  /* Set animation properties */
+  animation-name: rotation; /* Name of the keyframes animation */
+  animation-duration: 10s; /* Duration of one full spin (adjust as needed) */
+  animation-iteration-count: infinite; /* Makes it spin forever */
+  animation-timing-function: linear; /* Ensures a constant speed */
+  z-index: 1;
+  float:center;
+  margin: 5px;
+}
+
+#Content {
+  gap: 100px; /* Adds space between the items */
+  text-align: center;
+  margin: auto;
+}
+
+.TextContainer{
+
+    font-family:'Trebuchet MS';
+    text-align: center;
+    font-size: large;
+    color: black;
+}
+
+.CafeShop{  
+    border-radius: 80px;
+    border-style:groove;
+}
+
+.TextContainer1{
+    font-family:'Trebuchet MS';
+    text-align: center;
+    width: auto;
+    font-size: large;
+    color: black;
+    padding: 10px;
+}
+
+.carousel-indicators {
+    display: none;
+    color: black;
+    
+}
+
+.Team{
+    border-radius: 80px;
+    border-style:groove;
+}
+
+.Owners{
+    border-radius: 80px;
+    border-style:groove;
+}
+
+#Footer {
+  text-align: center;
+}
+
+.footerM {
+    margin: auto;
+    color: black;
+}
+
+#Nav {
+    background-size: 100%;
+    background-repeat: no-repeat;
+    text-align: center;
+    padding: 10px;
+    margin: 10px;
+    font-size: 30px;
+    font-family:'Trebuchet MS';
+   
+}
+
+li {
+    display: inline;
+    padding: 10px;
+    justify-content: center;}
+
+a{
+    color: black;
+    text-decoration: none;
+}
